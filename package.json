@@ -54,7 +54,7 @@
     "@types/node": "^26.0.0",
     "eslint": "9.39.5",
     "n8n-workflow": "2.49.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "release-it": "^21.0.0",
     "typescript": "6.0.3"
   },
